@@ -4,6 +4,7 @@ author_note_link: https://deboraazevedo.github.io/?utm_source=blogdajess
 bookbanner: true
 comments: true
 date: 2022-01-01 12:34:20-02:00
+last_modified_at: 2026-06-20
 description: See how to use git checkout and git switch to create a branch and switch
   to it with just one command
 image: /images/covers/pro_tip.webp
@@ -28,7 +29,7 @@ type: post
 author_note: true
 ---
 
-Every time you create a new branch in Git you need to switch to that branch before committing. In this pro tip I'll show you my favorite shortcut to create a branch and switch to it, all at the same time.
+Creating a new branch in Git is one of those everyday commands you run without thinking, until you realize you have been typing two commands when one would do. Every time you create a branch you also need to switch to it before you start committing, and there is a shortcut that does both at once. In this pro tip I will show you the traditional way to create a branch, then my favorite shortcut to create one and switch to it in a single command.
 
 ## Traditional ways to create a branch
 
@@ -74,6 +75,12 @@ git switch -c branch-4
 Also with a similar result to what we saw previously:
 
 ![image showing the result of the command git switch -c branch-4](/images/git-atalhos/git-switch-c-fig4.webp)
+
+## Recapping
+
+To create a new branch and switch to it in one command, you have two options: `git checkout -b branch-name` or `git switch -c branch-name`. Both create the branch and move you onto it right away, so you can start committing. The longer way, `git branch` followed by `git checkout` or `git switch`, still works, but the shortcut saves you a step every time.
+
+If you are tidying up your Git workflow, you might also like how to [update a branch with git rebase](https://jtemporal.com/updating-a-branch-with-git-rebase/) and [undoing the last commit and reusing the message](https://jtemporal.com/undoing-the-last-commit-and-reusing-the-message/).
 
 ## GitFichas
 

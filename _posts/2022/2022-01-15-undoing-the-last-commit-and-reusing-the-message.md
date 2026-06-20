@@ -4,6 +4,7 @@ author_note_link: https://deboraazevedo.github.io/?utm_source=blogdajess
 bookbanner: true
 comments: true
 date: 2022-01-15 11:25:00-02:00
+last_modified_at: 2026-06-20
 description: Undo the last commit with git reset using --soft and reuse the message
   with ORIG_HEAD
 image: /images/covers/pro_tip.webp
@@ -28,7 +29,7 @@ type: post
 author_note: true
 ---
 
-Undoing and redoing commits is part of everyday life, so it's important to understand the commands that can help us along the way. In this pro tip I will teach you how to do two things:
+Undoing and redoing commits is part of everyday life, so it is important to understand the commands that help along the way. Sometimes people call this uncommitting: you want to undo the last commit but keep your changes so you can recommit them somewhere else. In this pro tip I will teach you two things:
 
 1. Undo the last commit so you can keep the changes on *staging*;
 1. Reuse the content of the undone commit to make a new commit.
@@ -49,7 +50,7 @@ As an example, I have here a history of a project in which there are two commits
 
 Now it’s time to undo our wrong commit.
 
-## Undoing the last commit softly
+## Undoing the last commit while keeping the changes (git reset --soft)
 
 Given this scenario, the first step is to use the command `git reset`. Maybe you don't know that there is a flag that while undoing a commit with `git reset`, it allows you to keep the commit changes on staging and the commit message stored in a special variable that I'll show you in a bit. That flag is `--soft`.
 
@@ -64,6 +65,8 @@ The flag `--soft` indicates that you want to undo the commit subtly, in other wo
 ![Screenshot showing the output of the command git reset HEAD^ --soft](/images/git-reset/git-reset-fig-9.webp)
 
 Now let's redo the commit in the right place and reuse the message.
+
+If you ever go further than a soft reset, say a `git reset --hard`, and lose work in the process, do not panic: the [git reflog](https://jtemporal.com/recovering-lost-commits-with-git-reflog/) can usually bring it back.
 
 ## Reusing the commit message
 

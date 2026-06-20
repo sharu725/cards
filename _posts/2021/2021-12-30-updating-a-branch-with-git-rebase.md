@@ -5,6 +5,7 @@ author_note_link: https://deboraazevedo.github.io/?utm_source=blogdajess
 bookbanner: true
 comments: true
 date: 2021-12-30 12:34:20-02:00
+last_modified_at: 2026-06-20
 description: See how to use git rebase to bring all the most recent commits to your
   current branch
 image: /images/covers/pro_tip.webp
@@ -30,7 +31,7 @@ type: post
 
 The command `git rebase` can be used to make various history adjustments, from rewriting the commit tree (and by doing that rewriting the history) to even pushing commits forward as if the branch were created in the future.
 
-In this pro tip I will show you how to use `git rebase` to update a branch.
+In this pro tip I will show you how to use `git rebase` to update a branch, bringing in the latest commits from main (or master) so your working branch is current.
 
 ## Creating a example history
 
@@ -46,7 +47,7 @@ Knowing that `main` is more up-to-date than your branch `task-2` and following t
 
 ![image showing the result of git log --graph command showing the branch task-2 with outdated history](/images/git-rebase-ajustar-origem/git-log-graph-correct-branch-fig7.webp)
 
-## Updating the current branch
+## Updating your branch from main with git rebase
 
 There are a few ways to update the current branch, one of them is using `git merge` and merging the most updated branch, in this case `main`, into the branch you want to update in this case `task-2`. The other way is using the rebase that I'm going to show you now.
 
@@ -77,9 +78,9 @@ And the history graph should look like this:
 
 ## Wrapping up
 
-Wrapping up, we have an important thing to point out now that our branch is updated: the rebase will only happen without interruptions, as shown in this pro tip blog post, if there are no conflicts, otherwise the rebase will be suspended and the [conflicts must be resolved]() before continuing.
+Wrapping up, we have an important thing to point out now that our branch is updated: the rebase will only happen without interruptions, as shown in this pro tip blog post, if there are no conflicts, otherwise the rebase will be suspended and the [conflicts must be resolved](https://jtemporal.com/solving-conflicts/) before continuing.
 
-ow you know how to update a branch using rebase, if you want more details about the command `git rebase`, I recommend [reading its documentation](https://git-scm.com/docs/git-rebase/).
+Now you know how to update a branch using rebase, if you want more details about the command `git rebase`, I recommend [reading its documentation](https://git-scm.com/docs/git-rebase/). And if a rebase ever goes sideways and you lose a commit, the [git reflog](https://jtemporal.com/recovering-lost-commits-with-git-reflog/) can help you get it back.
 
 Below you can see the git study card that can help you remember the command `git rebase` to update a branch:
 
