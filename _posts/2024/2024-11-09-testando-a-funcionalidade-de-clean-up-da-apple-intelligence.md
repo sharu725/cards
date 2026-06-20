@@ -2,7 +2,8 @@
 bookbanner: true
 comments: true
 date: 2024-11-09 05:00:00+00:00
-description: Remover objetos de fotos não é novidade, mas com certeza é divertido.
+last_modified_at: 2026-06-20
+description: Um olhar sobre como a funcionalidade Clean Up da Apple Intelligence apaga objetos de fotos no iPhone e iPad, com imagens reais de antes e depois.
 image: /images/covers/tutorial.webp
 lang: pt
 layout: post
@@ -12,7 +13,7 @@ tags:
 - LLMs
 - edição de fotos
 - português
-title: Testando a Funcionalidade de Clean Up da Apple Intelligence
+title: 'Apple Intelligence Clean Up: removendo objetos de fotos no iPhone'
 translations:
 - lang: en
   url: /testing-apple-intelligence-s-clean-up-tool

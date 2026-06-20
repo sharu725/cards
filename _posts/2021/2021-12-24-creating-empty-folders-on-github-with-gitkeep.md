@@ -4,7 +4,8 @@ author_note_link: https://deboraazevedo.github.io/?utm_source=blogdajess
 bookbanner: true
 comments: true
 date: 2021-12-24 12:34:20-02:00
-description: Understand how to use .gitkeep
+last_modified_at: 2026-06-20
+description: Git doesn't track empty folders. Here's how the .gitkeep file lets you commit an empty directory and keep your project's folder structure.
 image: /images/covers/pro_tip.webp
 lang: en
 layout: post
@@ -19,7 +20,7 @@ tags:
 - git
 - english
 - pro tip
-title: Creating empty folders on GitHub with .gitkeep
+title: Creating empty folders in git with .gitkeep
 translations:
 - lang: pt
   url: /criando-pastas-vazias-no-github-com-o-gitkeep

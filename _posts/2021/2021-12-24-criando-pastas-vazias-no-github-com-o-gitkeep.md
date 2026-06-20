@@ -2,7 +2,8 @@
 bookbanner: true
 comments: true
 date: 2021-12-24 12:34:20-02:00
-description: Entenda pra que serve e como usar o arquivo .gitkeep
+last_modified_at: 2026-06-20
+description: O git não acompanha pastas vazias. Veja como o arquivo .gitkeep deixa você commitar um diretório vazio e manter a estrutura de pastas do projeto.
 image: /images/covers/colinha.webp
 lang: pt
 layout: post
@@ -17,7 +18,7 @@ tags:
 - git
 - português
 - colinha
-title: Criando pastas vazias no GitHub com o .gitkeep
+title: Criando pastas vazias no git com o .gitkeep
 translations:
 - lang: en
   url: /creating-empty-folders-on-github-with-gitkeep
