@@ -3,6 +3,7 @@ author_note: false
 bookbanner: true
 comments: true
 date: 2022-01-15 11:25:00-02:00
+last_modified_at: 2026-06-20
 description: Desfaça o último commit com git reset usando --soft e reutilize a mensagem
   com o ORIG_HEAD
 image: /images/covers/colinha.webp
@@ -26,7 +27,7 @@ translations:
 type: post
 ---
 
-Desfazer e refazer commits faz parte do dia-a-dia, então é importante entender os comandos que podem ajudar a gente nesse caminho. Nessa colinha eu vou te ensinar a fazer duas coisas:
+Desfazer e refazer commits faz parte do dia a dia, então é importante entender os comandos que podem ajudar a gente nesse caminho. Às vezes isso é chamado de "descommitar": você quer desfazer o último commit mas manter suas alterações para commitar de novo em outro lugar. Nessa colinha eu vou te ensinar a fazer duas coisas:
 
 1. Desfazer o último commit de forma que você possa manter as alterações em _staging_;
 2. Reaproveitar o conteúdo do commit desfeito para fazer um novo commit.
@@ -47,7 +48,7 @@ Para exemplificar eu tenho aqui um histórico de um projeto em que temos dois co
 
 Agora chegou a hora de desfazer o nosso commit incorreto.
 
-## Desfazendo o último commit de forma soft
+## Desfazendo o último commit mantendo as alterações (git reset --soft)
 
 Dado esse cenário, o primeiro passo é usar o comando `git reset`. Talvez você não saiba que existe uma _flag_ que ao desfazer um commit com o `git reset` permite que você mantenha as alterações do commit em staging e a mensagem de commit guardada numa variável especial que vou te mostrar jájá, essa _flag_ é a `--soft`.
 
@@ -62,6 +63,8 @@ A flag `--soft` indica que você quer desfazer o commit de forma mais sutil, ou 
 ![captura de tela mostrando o resultado do comando git reset HEAD^ --soft](/images/git-reset/git-reset-fig-9.webp)
 
 Agora vamos refazer o commit no lugar certo e reaproveitar a mensagem.
+
+Se você for além de um reset soft, digamos um `git reset --hard`, e perder trabalho no processo, não entre em pânico: o [git reflog](/recuperando-commits-perdidos-com-git-reflog/) geralmente consegue trazer de volta.
 
 ## Reaproveitando a mensagem de commit
 

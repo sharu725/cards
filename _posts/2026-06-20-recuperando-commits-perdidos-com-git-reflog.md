@@ -4,6 +4,7 @@ type: post
 bookbanner: true
 comments: true
 date: 2026-06-20T12:00:00+00:00
+last_modified_at: 2026-06-20
 description: Aprenda como o git reflog registra seus movimentos no Git, como ler as entradas e como restaurar um estado anterior.
 image: /images/covers/colinha.webp
 lang: pt
@@ -77,3 +78,6 @@ Recapitulando os passos para restaurar um estado anterior perdido com o reflog:
 1. Encontre o estado para o qual você quer voltar e copie o hash.
 2. Confira se esse é mesmo o estado que você quer restaurar com `git switch <hash>`. Se não for, repita os passos 1 e 2 até encontrar o estado certo.
 3. Rode `git reset --hard <hash>` para voltar para ele.
+
+
+O reflog combina bem com os outros comandos que movem o HEAD: [desfazendo o último commit e reaproveitando a mensagem](https://jtemporal.com/desfazendo-o-ultimo-commit-e-reaproveitando-a-mensagem/), [atualizando um branch com git rebase](https://jtemporal.com/atualizando-um-branch-com-git-rebase/), e [usando git stash](https://jtemporal.com/usando-git-stash-e-git-stash-pop/). Se algum deles te fizer perder trabalho, o reflog é a sua rede de segurança.

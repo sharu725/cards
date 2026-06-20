@@ -2,6 +2,7 @@
 bookbanner: true
 comments: true
 date: 2022-01-23 11:25:00-02:00
+last_modified_at: 2026-06-20
 description: Entenda como usar git stash e git stash pop na prática
 image: /images/covers/colinha.webp
 lang: pt
@@ -17,7 +18,7 @@ tags:
 - git
 - português
 - colinha
-title: Usando git stash e git stash pop
+title: 'Usando git stash: pop, apply e drop'
 translations:
 - lang: en
   url: /using-git-stash-and-git-stash-pop
@@ -27,7 +28,7 @@ author_note: false
 
 Mudar de branches durante o meio de trabalho é algo que acontece com certa frequência, por exemplo, para resolver um bug fazendo um _"hotfix"_ em um outro branch enquanto você está desenvolvendo uma tarefa.
 
-Existem algumas formas de interromper o trabalho, incluindo fazer commits. A minha forma favorita é usando os comandos `git stash` e `git stash pop`. Muitas pessoas confundem o funcionamento desses dois comandos, então vamos resolver isso. 😉
+Existem algumas formas de interromper o trabalho, incluindo fazer commits. A minha forma favorita é usando os comandos `git stash` e `git stash pop`. Muitas pessoas confundem o funcionamento desses dois comandos, assim como os relacionados `git stash apply` e `git stash drop`, então vamos esclarecer todos eles. 😉
 
 ## O que é o stash
 
@@ -75,6 +76,26 @@ O `pop` vai remover o stash mais recente da pilha e aplicar as mudanças que ele
 
 Agora você tem tudo que precisa pra continuar seu trabalho.
 
+## Mantendo o stash com apply
+
+E se você quiser suas mudanças de volta, mas prefere manter o stash por aí, talvez para aplicar em mais de um branch? É para isso que serve o `git stash apply`. Ele funciona como o pop, só que não remove o stash da pilha:
+
+```console
+git stash apply
+```
+
+Na versão curta: `pop` aplica o stash e remove ele, `apply` aplica e mantém. Use o apply quando você ainda não tem certeza de que terminou com aquelas mudanças.
+
+## Limpando com drop
+
+Como o `apply` deixa o stash na pilha, em algum momento você vai querer limpar isso. Use `git stash drop` para remover o stash mais recente sem aplicá-lo:
+
+```console
+git stash drop
+```
+
+Você também pode remover um stash específico passando o índice dele, por exemplo `git stash drop stash@{2}` para remover o que está no índice dois. E se quiser apagar todos os stashes de uma vez, `git stash clear` faz isso.
+
 ## Como adicionar um arquivo novo à um stash
 
 Como falei anteriormente, arquivos novos não entram num stash, isso acontece por que eles não possuem rastreamento anterior. Por exemplo, digamos que enquanto estivesse trabalhando no branch `tarefa`, você, além de modificar o arquivo `arquivo-tarefa.txt`, você tenha criado o arquivo `arquivo-2.txt`, de deixando com o resultado a seguir no seu diretório de trabalho:
@@ -100,6 +121,8 @@ E já que você sabe aplicar um stash e remover ele da lista com o `git stash po
 ![imagem mostrando o resultado de git stash pop depois do ultimo stash](/images/git-stash/resultado-git-stash-pop-com-arquivo-novo-em-staging.webp)
 
 E agora você já sabe usar `git stash`. 🎉
+
+Se um stash parecer ter sumido, ou você perder trabalho por causa de um `reset` ou `rebase`, o [git reflog](/recuperando-commits-perdidos-com-git-reflog/) pode te ajudar a recuperar.
 
 ## GitFichas
 
