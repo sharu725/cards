@@ -3,6 +3,7 @@ author_note: false
 bookbanner: true
 comments: true
 date: 2021-12-30 12:34:20-02:00
+last_modified_at: 2026-06-20
 description: Veja como usar git rebase para trazer commits mais recentes para o branch
   atual
 image: /images/covers/colinha.webp
@@ -28,7 +29,7 @@ type: post
 
 O comando `git rebase` pode ser usado para fazer vários ajustes de histórico, desde reescrever a árvore de commits, reescrevendo assim o histórico, até mesmo empurrar commits para um ponto mais a frente como se o branch fosse criado no futuro.
 
-Nessa colinha vou te mostrar como usar `git rebase` pra atualizar um branch.
+Nessa colinha vou te mostrar como usar `git rebase` para atualizar um branch, trazendo os commits mais recentes do main (ou master) para o seu branch de trabalho ficar em dia.
 
 ## Criando um histórico de exemplo
 
@@ -44,7 +45,7 @@ Sabendo que o `main` está mais atualizado que o seu branch `tarefa-2` e seguind
 
 ![imagem com o resultado do comando git log --graph mostrando o ramo tarefa-2 com histórico antes da atualização](/images/git-rebase-ajustar-origem/git-rebase-origem-fig-7.webp)
 
-## Atualizando o branch atual
+## Atualizando seu branch a partir do main com git rebase
 
 Existem algumas formas de atualizar o branch atual, uma delas é usando o `git merge` e fazendo o _merge_ do branch mais atualizado, nesse caso o `main`, no branch que você quer atualizar nesse caso o `tarefa-2`. A outra forma é usando o _rebase_ que vou te mostrar agora.
 
@@ -76,7 +77,7 @@ E o grafo de histórico deverá se mostrar assim:
 
 Para finalizar temos uma coisa importante de notar agora que nosso branch está atualizado: o rebase só acontecerá sem interrupções, como mostrado nessa colinha, caso não existam conflitos, caso contrário o rebase será suspendido e os [conflitos devem ser resolvidos](https://jtemporal.com/resolvendo-conflitos/) antes de continuar.
 
-Agora você sabe atualizar um branch usando o rebase, caso queira mais detalhes sobre o comando `git rebase`, recomendo a leitura da [documentação do mesmo em português](https://git-scm.com/docs/git-rebase/pt_BR). 
+Agora você sabe atualizar um branch usando o rebase, caso queira mais detalhes sobre o comando `git rebase`, recomendo a leitura da [documentação do mesmo em português](https://git-scm.com/docs/git-rebase/pt_BR). E se um rebase der errado e você perder um commit, o [git reflog](/recuperando-commits-perdidos-com-git-reflog/) pode te ajudar a recuperá-lo.
 
 Abaixo você pode ver uma ficha que pode te ajudar a lembrar do comando `git rebase` para atualizar um branch:
 
