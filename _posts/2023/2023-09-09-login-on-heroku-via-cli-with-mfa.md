@@ -4,8 +4,8 @@ author_note_link: https://deboraazevedo.github.io/?utm_source=blogdajess
 bookbanner: true
 comments: true
 date: 2023-12-04 09:01:00+00:00
-description: Using Heroku CLI on GitHub Codespaces and logging in without a browser
-  even with MFA enabled
+last_modified_at: 2026-06-20
+description: How to log in to the Heroku CLI from the terminal without a browser, even with multi-factor authentication (MFA) turned on. Handy on GitHub Codespaces.
 image: /images/covers/pro_tip.webp
 lang: en
 layout: post
@@ -18,7 +18,7 @@ tags:
 - auth
 - authorization
 - english
-title: Login on Heroku via CLI with MFA enabled
+title: Heroku CLI login from the terminal with MFA enabled
 translations:
 - lang: pt
   url: /login-no-heroku-via-linha-de-comando-com-mfa-ativado

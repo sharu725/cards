@@ -2,8 +2,8 @@
 bookbanner: true
 comments: true
 date: 2023-08-19 11:25:00+00:00
-description: Chega de confusão na hora de ajustar o nome de um arquivo em projetos
-  git
+last_modified_at: 2026-06-20
+description: Renomeie um arquivo no git sem bagunçar o histórico. Aprenda como o git mv renomeia arquivos em um passo só, pro git não achar que você apagou e criou outro.
 image: /images/covers/colinha.webp
 lang: pt
 layout: post
@@ -18,7 +18,7 @@ tags:
 - git
 - português
 - colinha
-title: Renomeando arquivos no Git do jeito certo
+title: Renomeando arquivos no Git do jeito certo (usando git mv)
 translations:
 - lang: en
   url: /renaming-files-in-git-the-right-way

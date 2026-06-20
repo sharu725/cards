@@ -4,7 +4,8 @@ author_note_link: https://deboraazevedo.github.io/?utm_source=blogdajess
 bookbanner: true
 comments: true
 date: 2023-12-01 11:25:00+00:00
-description: No more confusion caused by trying to rename a file in a git project
+last_modified_at: 2026-06-20
+description: Rename a file in git without breaking your history. Learn how git mv renames files in one step so git doesn't think you deleted and recreated them.
 image: /images/covers/pro_tip.webp
 lang: en
 layout: post
@@ -19,7 +20,7 @@ tags:
 - git
 - english
 - protip
-title: 'Renaming files in Git: the right way'
+title: 'Renaming files in Git: the right way (using git mv)'
 translations:
 - lang: pt
   url: /renomeando-arquivos-no-git-do-jeito-certo

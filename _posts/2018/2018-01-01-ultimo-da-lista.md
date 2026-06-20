@@ -1,7 +1,8 @@
 ---
 comments: true
 date: '2018-01-01 10:00:00'
-description: Como pegar o último item de uma lista em Python
+last_modified_at: 2026-06-20
+description: Como pegar o último item de uma lista em Python usando indexação negativa, do jeito limpo no lugar de len(minha_lista) menos um.
 image: /images/covers/colinha.webp
 lang: pt
 layout: post
@@ -12,7 +13,7 @@ tags:
 - listas
 - manipulação de listas
 - português
-title: O último da lista com Python
+title: Pegando o último elemento de uma lista em Python
 translations:
 - lang: en
   url: /the-last-of-a-list-in-python

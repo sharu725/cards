@@ -4,7 +4,8 @@ author_note_text: This blog post was adapted for English by Debora Azevedo.
 author_note_link: https://deboraazevedo.github.io/?utm_source=blogdajess
 comments: true
 date: 2023-09-11 09:10:00+00:00
-description: How to get the last item of a list with Python
+last_modified_at: 2026-06-20
+description: How to get the last item of a list in Python using negative indexing, the clean way instead of len(my_list) minus one.
 image: /images/covers/pro_tip.webp
 lang: en
 layout: post
@@ -12,7 +13,7 @@ tags:
 - python
 - english
 - en
-title: The last of the list with Python
+title: Getting the last element of a list in Python
 translations:
 - lang: pt
   url: /ultimo-da-lista
