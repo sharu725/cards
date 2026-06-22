@@ -1,6 +1,6 @@
 ---
 layout: post
-type: talk
+type: video
 title: "git stash: save your work without committing"
 date: 2026-06-18 00:00:00 -0300
 last_modified_at: 2026-06-18

@@ -47,6 +47,13 @@ Talks I've given in the past. The links below take you to the raw Markdown conte
 {% for post in site.posts %}{% if post.type == "talk" %}- [{{ post.title }}](https://raw.githubusercontent.com/jtemporal/jtemporal.github.io/refs/heads/main/{{ post.path }})
 {% endif %}{% endfor %}
 
+## Videos
+
+Short video transcripts. The links below take you to the raw Markdown content.
+
+{% for post in site.posts %}{% if post.type == "video" %}- [{{ post.title }}](https://raw.githubusercontent.com/jtemporal/jtemporal.github.io/refs/heads/main/{{ post.path }})
+{% endif %}{% endfor %}
+
 ## All posts
 
 All of my posts on the blog jtemporal.com. The links below take you to the raw Markdown content.

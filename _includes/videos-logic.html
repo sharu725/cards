@@ -1,0 +1,19 @@
+{% include language-detection.html %}
+<div class="row">
+  <h2>{% if current_lang == "en" %}Videos{% else %}Vídeos{% endif %}</h2>
+</div>
+<br>
+<div class="row pack">
+  {% for post in site.posts %}
+    {% if post.type == "video" %}
+      <div class="col-md-4 card">
+        <a href="{{ post.url | prepend: site.url }}" class="index-anchor">
+          <div class="panel panel-default">
+            {% include images-logic.html %}
+            {% include post-card.html %}
+          </div>
+        </a>
+      </div>
+    {% endif %}
+  {% endfor %}
+</div>
